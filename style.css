@@ -1,103 +1,151 @@
-*{
+/* RESET */
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+/* BODY */
 body {
     background-color: #BFB6A4;
+    font-family: "Poppins", sans-serif;
 }
 
-#naslov{
-  font-family: "Poppins", sans-serif;
-  font-weight: 700;
-  font-style: normal;
-  color: #2B3A2E;
-  font-size: 40px;
-}
-
+/* HEADER */
 header {
-  display: flex;
-  justify-content: center; /* centriraj naslove horizontalno */
-  align-items: center;     /* centriraj ih vertikalno */
-  position: relative;      /* da se slike pozicioniraju u odnosu na header */
-  height: 200px;           /* možeš promijeniti visinu po želji */
-  text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 200px;
+    text-align: center;
 }
 
-main {
+/* NASLOVI */
+.naslovi {
+    text-align: center;
+    z-index: 2;
+}
+
+#naslov {
+    font-weight: 700;
+    color: #2B3A2E;
+    font-size: 40px;
+}
+
+#podnaslov {
+    font-weight: 600;
+    color: #2E7D32;
+    font-size: 15px;
+}
+
+/* SLIKE U HEADERU */
+#slika1 img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 500px;
+    height: auto;
+}
+
+#slika2 img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 500px;
+    height: auto;
+}
+
+/* ========================= */
+/* CONTAINER (DASHBOARD) */
+/* ========================= */
+.container {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-}
+    gap: 25px;
 
-#slika1 img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 500px; /* možeš prilagoditi */
-  height: auto;
-}
-
-#slika2 img {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 500px; /* možeš prilagoditi */
-  height: auto;
-}
-
-.container{
-    border: 3px solid black;
-    height: 500px;
     width: 600px;
-    margin-left: 30%;
-    background-color: #2b3a2eb7;
+    max-width: 90%;
+    height: 500px;
+    margin: 40px auto;
+
+    background-color: #2b3a2edc;
+    border-radius: 20px;
+    padding: 30px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
+/* REDOVI PODATAKA */
+.container p {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 
-.naslovi {
-align-items: center;
-text-align: center;
+    padding: 14px 22px;
+    border-radius: 12px;
+
+    background-color: rgba(255, 255, 255, 0.08);
+
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
 }
 
-#podnaslov {
-    font-family: "Poppins", sans-serif;
-  font-weight: 600;
-  font-style: normal;
-  color: #2E7D32;
-  font-size: 15px;
+/* VRIJEDNOSTI */
+.container span {
+    font-weight: 600;
+    color: #C8E6C9;
 }
 
+/* STATUS PUMPE */
+#pump {
+    color: #FFD54F;
+}
+
+/* RESPONSIVE */
 @media (max-width: 768px) {
-  header {
-    flex-direction: column; /* slike i tekst idu jedan ispod drugog ako zatreba */
-    height: auto;
-    padding-top: 100px;
-  }
+    header {
+        height: auto;
+        padding: 100px 0 40px;
+    }
 
-  /* slike manje i malo niže da ne preklapaju tekst */
-  #slika1 img, #slika2 img {
-    width: 150px;
-    opacity: 0.7;
-  }
+    #slika1 img,
+    #slika2 img {
+        width: 150px;
+        opacity: 0.7;
+    }
 
-  #slika1 img {
-    top: 10px;
-    left: 10px;
-  }
+    #slika1 img {
+        top: 10px;
+        left: 10px;
+    }
 
-  #slika2 img {
-    top: 10px;
-    right: 10px;
-  }
+    #slika2 img {
+        top: 10px;
+        right: 10px;
+    }
 
-  /* naslovi prilagođeni manjim ekranima */
-  #naslov {
-    font-size: 28px;
-  }
+    #naslov {
+        font-size: 28px;
+    }
 
-  #podnaslov {
-    font-size: 13px;
-    margin: 5px 20px; /* da ne dodiruje ivice ekrana */
-  }
+    #podnaslov {
+        font-size: 13px;
+        margin: 5px 20px;
+    }
+
+    .container {
+        height: auto;
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .container p {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
 }

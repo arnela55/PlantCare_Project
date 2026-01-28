@@ -1,4 +1,4 @@
-const FIREBASE_URL = "https://smart-plant-watering-sys-c1e6b-default-rtdb.firebaseio.com/plant.json"; // zamijeni sa svojim URL-om
+const FIREBASE_URL = "https://smart-plant-watering-sys-c1e6b-default-rtdb.firebaseio.com/plant.json"; 
 
 async function fetchData() {
     try {
